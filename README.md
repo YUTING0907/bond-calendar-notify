@@ -8,7 +8,7 @@
 - `.github/workflows/keepalive.yml`：每月记录一次仓库活动，降低公开仓库的定时工作流因长期无活动而被 GitHub 自动停用的风险。
 - `bonds.py`：负责接口请求、日期筛选和 Server 酱推送。
 
-默认在没有新债时不推送。将工作流中的 `NOTIFY_WHEN_EMPTY` 改为 `"true"` 后，可每天收到“今日无可申购新债”的确认消息。
+当天没有可申购新债时，工作流也会推送“今日无可申购新债”。
 
 ## 配置
 
@@ -47,6 +47,6 @@ python bonds.py --dry-run
 - **没有产生新的运行记录**：先确认工作流是否显示 `disabled_inactivity`，如是则点击 `Enable workflow`。
 - **Validate configuration 失败**：检查 `SERVERCHAN_API_KEY` 是否存在且名称完全一致。
 - **Push today's bonds 失败**：展开对应步骤查看东方财富或 Server 酱的错误信息。
-- **希望每天都收到确认**：把 `NOTIFY_WHEN_EMPTY` 设置为 `"true"`。
+- **只想在有新债时收到通知**：把 `NOTIFY_WHEN_EMPTY` 设置为 `"false"`。
 
 如果任务必须具备严格的准点和可用性保障，建议将定时调度迁移到云函数或其他专用定时服务；GitHub Actions 的计划任务仍可能因平台负载而延迟。

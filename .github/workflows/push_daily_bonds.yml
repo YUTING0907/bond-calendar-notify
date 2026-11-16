@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 10
     env:
       SERVERCHAN_API_KEY: ${{ secrets.SERVERCHAN_API_KEY }}
-      NOTIFY_WHEN_EMPTY: "false"
+      NOTIFY_WHEN_EMPTY: "true"
       TZ: Asia/Shanghai
 
     steps:
