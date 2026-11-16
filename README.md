@@ -1,6 +1,6 @@
 # bond-calendar-notify 📱
 
-每天北京时间 09:17 查询东方财富可转债日历，并通过 Server 酱推送当天可申购的新债。
+每天计划在北京时间 07:17 查询东方财富可转债日历，并通过 Server 酱推送当天可申购的新债。
 
 ## 工作方式
 
@@ -19,7 +19,7 @@
 3. 打开 `Actions → push_bonds_daily`，点击 `Enable workflow`。
 4. 点击 `Run workflow` 手动运行一次，确认微信能收到通知。
 
-> GitHub 使用 UTC 执行 cron。`17 1 * * *` 对应北京时间每天 09:17，并避开 Actions 的整点拥堵时段。
+> GitHub 使用 UTC 执行 cron。`17 23 * * *` 对应北京时间每天 07:17，并避开 Actions 的整点拥堵时段。
 
 ## 本地验证
 

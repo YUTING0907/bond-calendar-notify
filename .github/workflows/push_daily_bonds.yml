@@ -3,8 +3,8 @@ name: push_bonds_daily
 on:
   workflow_dispatch:
   schedule:
-    # 北京时间每天 09:17；避开 GitHub Actions 整点高峰。
-    - cron: "17 1 * * *"
+    # 北京时间每天 07:17；避开 GitHub Actions 整点高峰。
+    - cron: "17 23 * * *"
 
 permissions:
   contents: read
